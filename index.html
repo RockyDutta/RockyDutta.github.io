@@ -196,38 +196,458 @@ footer{text-align:center;color:var(--mut);font-size:13px;padding:30px 20px 50px}
 </ul></details>
 </div>
 </article>
-<article class="proj card glass tilt rev"><div class="ico">Full stack · AI</div><h3>AI-Powered Photography Services Platform</h3>
-<p>React, Spring Boot, MySQL, FastAPI, LangChain/RAG, Docker, AWS EC2</p>
-<div class="links"><a href="https://github.com/RockyDutta/photoGraphy_services_provider" target="_blank" rel="noopener">GitHub ↗</a><a href="http://35.154.18.61:3000/" target="_blank" rel="noopener">Live Demo ↗</a></div>
-<details><summary>Contribution &amp; details</summary><ul><li>Built Spring Boot REST services with Spring Security, JWT, and RBAC; documented APIs in Swagger using layered controller–service–repository architecture.</li><li>Developed responsive React UI integrated with backend APIs.</li><li>Built a LangChain RAG chatbot exposed through FastAPI and containerized the full-stack app with Docker for AWS EC2 deployment.</li></ul></details></article>
-<article class="proj card glass tilt rev"><div class="ico">Full stack · CRUD</div><h3>Online Food Ordering &amp; Room Rental Apps</h3>
-<p>React, Node.js, Express.js, MySQL</p>
-<div class="links"><a href="https://github.com/RockyDutta" target="_blank" rel="noopener">GitHub ↗</a></div>
-<details><summary>Contribution &amp; details</summary><ul><li>Built two CRUD web apps with REST APIs for menu/cart/order flows and rental listings/availability.</li><li>Implemented request validation, error handling, and relational database schemas.</li></ul></details></article>
-<article class="proj card glass tilt rev"><div class="ico">AI · NLP</div><h3>AI Daily Expense Tracker</h3>
-<p>Python, NLP, Machine Learning</p>
-<div class="links"><a href="https://github.com/RockyDutta/AI_Daily_Expense_Tracker" target="_blank" rel="noopener">GitHub ↗</a></div>
-<details><summary>Contribution &amp; details</summary><ul><li>Built an AI-driven expense management application using NLP for real-time, semantic transaction classification.</li><li>Integrated automated data analysis to generate personalized spending analytics and support financial decision-making.</li></ul></details></article>
-<article class="proj card glass tilt rev"><div class="ico">AI · Web App</div><h3>AI Flower Classification System</h3>
-<p>Python, Scikit-Learn, Streamlit, Plotly, Pandas, Pytest</p>
-<div class="links"><a href="https://github.com/RockyDutta/AI-Flower-Classification" target="_blank" rel="noopener">GitHub ↗</a><a href="https://rockydutta-ai-flower-classification-app-xlvilf.streamlit.app/" target="_blank" rel="noopener">Live Demo ↗</a></div>
-<details><summary>Contribution &amp; details</summary><ul><li>Built an end-to-end machine learning pipeline to classify Iris species: data loading, cleaning, EDA, scaling, training, evaluation and model saving.</li><li>Compared K-Nearest Neighbors, Decision Tree, Random Forest and Logistic Regression using 5-fold cross-validation, with automatic best-model selection.</li><li>Developed a Streamlit web app with live predictions, confidence scores, Plotly probability charts and a dark/light theme.</li><li>Organized the code into modular components with an automated pytest suite and deployed it on Streamlit Community Cloud.</li></ul></details></article>
-<article class="proj card glass tilt rev"><div class="ico">Backend · REST API</div><h3>Warehouse Inventory Management System</h3>
-<p>Spring Boot, Spring Data JPA, Hibernate, MySQL, Maven, Swagger OpenAPI</p>
-<div class="links"><a href="https://github.com/RockyDutta/Warehouse_Inventory_Management_System" target="_blank" rel="noopener">GitHub ↗</a></div>
-<details><summary>Contribution &amp; details</summary><ul><li>Developed a Spring Boot REST API application for managing multi-warehouse inventory across multiple suppliers, using Spring Boot, Spring Data JPA, Hibernate, and MySQL.</li><li>Built RESTful APIs for CRUD operations — adding products, updating prices, deleting records, and searching warehouses by type and city.</li><li>Added filtering by category and quantity, with city-wise product views; tested all APIs using Swagger UI.</li></ul></details></article>
-<article class="proj card glass tilt rev"><div class="ico">Full stack · CRUD</div><h3>Room Rental Manager</h3>
-<p>React.js, Node.js, Express.js, MySQL, REST APIs</p>
-<div class="links"><a href="https://github.com/RockyDutta/room_rental_manager" target="_blank" rel="noopener">GitHub ↗</a></div>
-<details><summary>Contribution &amp; details</summary><ul><li>Built a web application to manage rental room listings with add, view, and update functionality.</li><li>Implemented RESTful APIs and a MySQL database for real-time room data management, with a React UI using dynamic table rendering and conditional styling based on availability.</li></ul></details></article>
-<article class="proj card glass tilt rev"><div class="ico">Frontend</div><h3>Interactive Contact Form UI</h3>
-<p>HTML5, CSS3, JavaScript (ES6+)</p>
-<div class="links"><a href="https://github.com/RockyDutta/sample_test_repo" target="_blank" rel="noopener">GitHub ↗</a></div>
-<details><summary>Contribution &amp; details</summary><ul><li>Built a responsive “Get in Touch” contact form using custom event listeners and DOM manipulation to manage form state and display dynamic success messages without page reloads.</li></ul></details></article>
-<article class="proj card glass tilt rev"><div class="ico">3D · Web</div><h3>Weather 3D Visualization</h3>
-<p>React, React Three Fiber, Three.js, drei, WeatherAPI</p>
-<div class="links"><a href="https://github.com/RockyDutta/3d-weather-codrops" target="_blank" rel="noopener">GitHub ↗</a><a href="https://3d-weather-codrops-blond.vercel.app/" target="_blank" rel="noopener">Live Demo ↗</a></div>
-<details><summary>Contribution &amp; details</summary><ul><li>An immersive 3D experience that turns real-time weather data from WeatherAPI.com into interactive atmospheres.</li><li>Particle systems for rain and snow, a dynamic day/night cycle and cinematic lens flares.</li><li>Forecast portals that let you step into tomorrow’s weather.</li><li>Built with React Three Fiber, Three.js and drei, with a mobile-responsive layout.</li><li>Based on the Codrops tutorial “Creating an Immersive 3D Weather Visualization with React Three Fiber”.</li></ul></details></article>
+<article class="proj proj-feat card glass tilt rev">
+<div class="proj-thumb" aria-hidden="true">
+<svg viewBox="0 0 480 310" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="480" height="310" fill="#0B0E17"/>
+<rect x="0.5" y="0.5" width="479" height="309" stroke="rgba(255,255,255,0.08)"/>
+<rect width="480" height="32" fill="#111626"/>
+<circle cx="18" cy="16" r="4" fill="#ff6b6b" fill-opacity="0.75"/>
+<circle cx="32" cy="16" r="4" fill="#ffd166" fill-opacity="0.75"/>
+<circle cx="46" cy="16" r="4" fill="#06d6a0" fill-opacity="0.75"/>
+<rect x="130" y="9" width="220" height="14" rx="7" fill="rgba(255,255,255,0.06)"/>
+<text x="240" y="19" fill="#9aa1b0" font-family="system-ui,sans-serif" font-size="8" text-anchor="middle">photography-services · 35.154.18.61:3000</text>
+<rect x="16" y="46" width="290" height="248" rx="10" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.08)"/>
+<rect x="28" y="58" width="110" height="8" rx="4" fill="#7cc4ff"/>
+<rect x="28" y="72" width="180" height="5" rx="2.5" fill="#9aa1b0" fill-opacity="0.6"/>
+<rect x="28" y="88" width="126" height="84" rx="8" fill="rgba(124,196,255,0.1)" stroke="rgba(124,196,255,0.25)"/>
+<circle cx="91" cy="122" r="18" fill="rgba(124,196,255,0.22)" stroke="#7cc4ff" stroke-width="1.5"/>
+<circle cx="91" cy="122" r="7" fill="#7cc4ff"/>
+<rect x="44" y="152" width="94" height="6" rx="3" fill="#eceef3" fill-opacity="0.8"/>
+<rect x="166" y="88" width="126" height="84" rx="8" fill="rgba(182,156,255,0.1)" stroke="rgba(182,156,255,0.25)"/>
+<rect x="210" y="106" width="38" height="28" rx="5" fill="rgba(182,156,255,0.25)" stroke="#b69cff" stroke-width="1.5"/>
+<rect x="182" y="152" width="94" height="6" rx="3" fill="#eceef3" fill-opacity="0.8"/>
+<rect x="28" y="186" width="264" height="94" rx="8" fill="rgba(255,255,255,0.035)" stroke="rgba(255,255,255,0.08)"/>
+<rect x="40" y="200" width="76" height="6" rx="3" fill="#7cc4ff"/>
+<rect x="40" y="216" width="160" height="5" rx="2.5" fill="#9aa1b0" fill-opacity="0.55"/>
+<rect x="40" y="230" width="130" height="5" rx="2.5" fill="#9aa1b0" fill-opacity="0.4"/>
+<rect x="40" y="248" width="74" height="18" rx="9" fill="#7cc4ff"/>
+<rect x="216" y="248" width="62" height="18" rx="9" fill="rgba(182,156,255,0.2)" stroke="#b69cff" stroke-opacity="0.5"/>
+<rect x="318" y="46" width="146" height="248" rx="10" fill="rgba(17,22,38,0.9)" stroke="rgba(124,196,255,0.3)"/>
+<rect x="330" y="58" width="84" height="7" rx="3.5" fill="#b69cff"/>
+<circle cx="446" cy="61" r="4" fill="#06d6a0"/>
+<rect x="330" y="80" width="110" height="28" rx="8" fill="rgba(255,255,255,0.06)"/>
+<rect x="340" y="91" width="82" height="5" rx="2.5" fill="#eceef3" fill-opacity="0.7"/>
+<rect x="352" y="118" width="100" height="36" rx="8" fill="rgba(124,196,255,0.16)" stroke="rgba(124,196,255,0.35)"/>
+<rect x="362" y="129" width="78" height="5" rx="2.5" fill="#7cc4ff"/>
+<rect x="362" y="139" width="54" height="4" rx="2" fill="#eceef3" fill-opacity="0.6"/>
+<rect x="330" y="164" width="114" height="36" rx="8" fill="rgba(255,255,255,0.06)"/>
+<rect x="340" y="175" width="90" height="5" rx="2.5" fill="#eceef3" fill-opacity="0.7"/>
+<rect x="340" y="185" width="66" height="4" rx="2" fill="#9aa1b0" fill-opacity="0.6"/>
+<rect x="330" y="256" width="94" height="22" rx="11" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)"/>
+<circle cx="442" cy="267" r="11" fill="#7cc4ff"/>
+</svg>
+</div>
+<div>
+<div class="ico">Full stack · AI</div>
+<h3>AI-Powered Photography Services Platform</h3>
+<p>Full-stack photography services booking platform with JWT/RBAC security, Swagger-documented Spring Boot REST APIs, a responsive React UI, and a separate FastAPI LangChain RAG chatbot containerized with Docker on AWS EC2.</p>
+<div class="proj-tags" aria-label="Technologies used">
+<span class="tag">React</span>
+<span class="tag">Spring Boot</span>
+<span class="tag">Spring Security (JWT, RBAC)</span>
+<span class="tag">MySQL</span>
+<span class="tag">FastAPI</span>
+<span class="tag">LangChain/RAG</span>
+<span class="tag">Docker</span>
+<span class="tag">AWS EC2</span>
+</div>
+<div class="proj-btns">
+<a class="btn p mag" href="http://35.154.18.61:3000/" target="_blank" rel="noopener">View Live Demo ↗</a>
+<a class="btn mag" href="https://github.com/RockyDutta/photoGraphy_services_provider" target="_blank" rel="noopener">GitHub ↗</a>
+</div>
+<details><summary>Contribution &amp; details</summary><ul><li>Built Spring Boot REST services with Spring Security, JWT, and RBAC; documented APIs in Swagger using layered controller–service–repository architecture.</li><li>Developed responsive React UI integrated with backend APIs.</li><li>Built a LangChain RAG chatbot exposed through FastAPI and containerized the full-stack app with Docker for AWS EC2 deployment.</li></ul></details>
+</div>
+</article>
+<article class="proj proj-feat card glass tilt rev">
+<div class="proj-thumb" aria-hidden="true">
+<svg viewBox="0 0 480 310" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="480" height="310" fill="#0B0E17"/>
+<rect x="0.5" y="0.5" width="479" height="309" stroke="rgba(255,255,255,0.08)"/>
+<rect width="480" height="32" fill="#111626"/>
+<circle cx="18" cy="16" r="4" fill="#ff6b6b" fill-opacity="0.75"/>
+<circle cx="32" cy="16" r="4" fill="#ffd166" fill-opacity="0.75"/>
+<circle cx="46" cy="16" r="4" fill="#06d6a0" fill-opacity="0.75"/>
+<rect x="145" y="9" width="190" height="14" rx="7" fill="rgba(255,255,255,0.06)"/>
+<text x="240" y="19" fill="#9aa1b0" font-family="system-ui,sans-serif" font-size="8" text-anchor="middle">food-ordering &amp; room-rental · CRUD</text>
+<rect x="16" y="46" width="218" height="248" rx="10" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.08)"/>
+<rect x="28" y="58" width="90" height="7" rx="3.5" fill="#7cc4ff"/>
+<rect x="28" y="76" width="194" height="44" rx="8" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.07)"/>
+<rect x="38" y="88" width="22" height="20" rx="4" fill="rgba(124,196,255,0.22)"/>
+<rect x="68" y="90" width="84" height="5" rx="2.5" fill="#eceef3" fill-opacity="0.8"/>
+<rect x="68" y="101" width="44" height="4" rx="2" fill="#7cc4ff"/>
+<rect x="184" y="90" width="28" height="16" rx="8" fill="#7cc4ff"/>
+<rect x="28" y="128" width="194" height="44" rx="8" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.07)"/>
+<rect x="38" y="140" width="22" height="20" rx="4" fill="rgba(182,156,255,0.22)"/>
+<rect x="68" y="142" width="96" height="5" rx="2.5" fill="#eceef3" fill-opacity="0.8"/>
+<rect x="68" y="153" width="44" height="4" rx="2" fill="#b69cff"/>
+<rect x="184" y="142" width="28" height="16" rx="8" fill="rgba(124,196,255,0.25)"/>
+<rect x="28" y="180" width="194" height="44" rx="8" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.07)"/>
+<rect x="38" y="192" width="22" height="20" rx="4" fill="rgba(124,196,255,0.22)"/>
+<rect x="68" y="194" width="76" height="5" rx="2.5" fill="#eceef3" fill-opacity="0.8"/>
+<rect x="68" y="205" width="44" height="4" rx="2" fill="#7cc4ff"/>
+<rect x="184" y="194" width="28" height="16" rx="8" fill="rgba(124,196,255,0.25)"/>
+<rect x="28" y="240" width="194" height="40" rx="8" fill="rgba(124,196,255,0.12)" stroke="rgba(124,196,255,0.3)"/>
+<rect x="40" y="257" width="70" height="6" rx="3" fill="#eceef3"/>
+<rect x="148" y="250" width="64" height="20" rx="10" fill="#7cc4ff"/>
+<rect x="246" y="46" width="218" height="248" rx="10" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.08)"/>
+<rect x="258" y="58" width="96" height="7" rx="3.5" fill="#b69cff"/>
+<rect x="258" y="76" width="194" height="64" rx="8" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.07)"/>
+<rect x="270" y="88" width="92" height="6" rx="3" fill="#eceef3" fill-opacity="0.85"/>
+<rect x="270" y="102" width="64" height="4" rx="2" fill="#9aa1b0" fill-opacity="0.6"/>
+<rect x="270" y="116" width="54" height="12" rx="6" fill="rgba(6,214,160,0.2)"/>
+<rect x="386" y="114" width="54" height="14" rx="7" fill="#b69cff"/>
+<rect x="258" y="148" width="194" height="64" rx="8" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.07)"/>
+<rect x="270" y="160" width="104" height="6" rx="3" fill="#eceef3" fill-opacity="0.85"/>
+<rect x="270" y="174" width="72" height="4" rx="2" fill="#9aa1b0" fill-opacity="0.6"/>
+<rect x="270" y="188" width="54" height="12" rx="6" fill="rgba(6,214,160,0.2)"/>
+<rect x="386" y="186" width="54" height="14" rx="7" fill="rgba(182,156,255,0.28)"/>
+<rect x="258" y="220" width="194" height="60" rx="8" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.07)"/>
+<rect x="270" y="232" width="84" height="6" rx="3" fill="#eceef3" fill-opacity="0.85"/>
+<rect x="270" y="246" width="60" height="4" rx="2" fill="#9aa1b0" fill-opacity="0.6"/>
+<rect x="270" y="258" width="54" height="12" rx="6" fill="rgba(255,107,107,0.2)"/>
+</svg>
+</div>
+<div>
+<div class="ico">Full stack · CRUD</div>
+<h3>Online Food Ordering &amp; Room Rental Apps</h3>
+<p>Two full-stack CRUD web applications featuring REST APIs for menu, cart, and order workflows alongside rental room listings, availability tracking, request validation, and relational database schemas.</p>
+<div class="proj-tags" aria-label="Technologies used">
+<span class="tag">React</span>
+<span class="tag">Node.js</span>
+<span class="tag">Express.js</span>
+<span class="tag">MySQL</span>
+<span class="tag">REST APIs</span>
+</div>
+<div class="proj-btns">
+<a class="btn mag" href="https://github.com/RockyDutta" target="_blank" rel="noopener">GitHub ↗</a>
+</div>
+<details><summary>Contribution &amp; details</summary><ul><li>Built two CRUD web apps with REST APIs for menu/cart/order flows and rental listings/availability.</li><li>Implemented request validation, error handling, and relational database schemas.</li></ul></details>
+</div>
+</article>
+<article class="proj proj-feat card glass tilt rev">
+<div class="proj-thumb" aria-hidden="true">
+<svg viewBox="0 0 480 310" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="480" height="310" fill="#0B0E17"/>
+<rect x="0.5" y="0.5" width="479" height="309" stroke="rgba(255,255,255,0.08)"/>
+<rect width="480" height="32" fill="#111626"/>
+<circle cx="18" cy="16" r="4" fill="#ff6b6b" fill-opacity="0.75"/>
+<circle cx="32" cy="16" r="4" fill="#ffd166" fill-opacity="0.75"/>
+<circle cx="46" cy="16" r="4" fill="#06d6a0" fill-opacity="0.75"/>
+<rect x="145" y="9" width="190" height="14" rx="7" fill="rgba(255,255,255,0.06)"/>
+<text x="240" y="19" fill="#9aa1b0" font-family="system-ui,sans-serif" font-size="8" text-anchor="middle">ai-daily-expense-tracker · NLP</text>
+<rect x="16" y="46" width="188" height="248" rx="10" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.08)"/>
+<rect x="30" y="58" width="90" height="6" rx="3" fill="#7cc4ff"/>
+<circle cx="110" cy="142" r="52" stroke="rgba(255,255,255,0.08)" stroke-width="18"/>
+<circle cx="110" cy="142" r="52" stroke="#7cc4ff" stroke-width="18" stroke-dasharray="140 200" stroke-linecap="round"/>
+<circle cx="110" cy="142" r="52" stroke="#b69cff" stroke-width="18" stroke-dasharray="90 250" stroke-dashoffset="-145" stroke-linecap="round"/>
+<rect x="86" y="138" width="48" height="8" rx="4" fill="#eceef3"/>
+<rect x="30" y="216" width="160" height="18" rx="6" fill="rgba(255,255,255,0.04)"/>
+<circle cx="42" cy="225" r="4" fill="#7cc4ff"/>
+<rect x="52" y="222" width="76" height="5" rx="2.5" fill="#9aa1b0"/>
+<rect x="30" y="240" width="160" height="18" rx="6" fill="rgba(255,255,255,0.04)"/>
+<circle cx="42" cy="249" r="4" fill="#b69cff"/>
+<rect x="52" y="246" width="68" height="5" rx="2.5" fill="#9aa1b0"/>
+<rect x="30" y="264" width="160" height="18" rx="6" fill="rgba(255,255,255,0.04)"/>
+<circle cx="42" cy="273" r="4" fill="#06d6a0"/>
+<rect x="52" y="270" width="84" height="5" rx="2.5" fill="#9aa1b0"/>
+<rect x="216" y="46" width="248" height="248" rx="10" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.08)"/>
+<rect x="230" y="58" width="120" height="6" rx="3" fill="#b69cff"/>
+<rect x="230" y="76" width="220" height="34" rx="8" fill="rgba(124,196,255,0.1)" stroke="rgba(124,196,255,0.25)"/>
+<rect x="242" y="89" width="144" height="6" rx="3" fill="#eceef3" fill-opacity="0.85"/>
+<rect x="398" y="84" width="42" height="18" rx="9" fill="#7cc4ff"/>
+<rect x="230" y="124" width="220" height="36" rx="8" fill="rgba(255,255,255,0.04)"/>
+<rect x="242" y="135" width="96" height="5" rx="2.5" fill="#eceef3" fill-opacity="0.8"/>
+<rect x="242" y="146" width="54" height="4" rx="2" fill="#7cc4ff"/>
+<rect x="392" y="136" width="46" height="10" rx="5" fill="rgba(124,196,255,0.22)"/>
+<rect x="230" y="168" width="220" height="36" rx="8" fill="rgba(255,255,255,0.04)"/>
+<rect x="242" y="179" width="110" height="5" rx="2.5" fill="#eceef3" fill-opacity="0.8"/>
+<rect x="242" y="190" width="60" height="4" rx="2" fill="#b69cff"/>
+<rect x="392" y="180" width="46" height="10" rx="5" fill="rgba(182,156,255,0.22)"/>
+<rect x="230" y="212" width="220" height="36" rx="8" fill="rgba(255,255,255,0.04)"/>
+<rect x="242" y="223" width="88" height="5" rx="2.5" fill="#eceef3" fill-opacity="0.8"/>
+<rect x="242" y="234" width="48" height="4" rx="2" fill="#06d6a0"/>
+<rect x="392" y="224" width="46" height="10" rx="5" fill="rgba(6,214,160,0.22)"/>
+<rect x="230" y="256" width="220" height="26" rx="6" fill="rgba(255,255,255,0.03)"/>
+<rect x="242" y="266" width="120" height="5" rx="2.5" fill="#9aa1b0"/>
+</svg>
+</div>
+<div>
+<div class="ico">AI · NLP</div>
+<h3>AI Daily Expense Tracker</h3>
+<p>AI-driven expense management application using Natural Language Processing for real-time semantic transaction classification and automated spending analytics.</p>
+<div class="proj-tags" aria-label="Technologies used">
+<span class="tag">Python</span>
+<span class="tag">NLP</span>
+<span class="tag">Machine Learning</span>
+</div>
+<div class="proj-btns">
+<a class="btn mag" href="https://github.com/RockyDutta/AI_Daily_Expense_Tracker" target="_blank" rel="noopener">GitHub ↗</a>
+</div>
+<details><summary>Contribution &amp; details</summary><ul><li>Built an AI-driven expense management application using NLP for real-time, semantic transaction classification.</li><li>Integrated automated data analysis to generate personalized spending analytics and support financial decision-making.</li></ul></details>
+</div>
+</article>
+<article class="proj proj-feat card glass tilt rev">
+<div class="proj-thumb" aria-hidden="true">
+<svg viewBox="0 0 480 310" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="480" height="310" fill="#0B0E17"/>
+<rect x="0.5" y="0.5" width="479" height="309" stroke="rgba(255,255,255,0.08)"/>
+<rect width="480" height="32" fill="#111626"/>
+<circle cx="18" cy="16" r="4" fill="#ff6b6b" fill-opacity="0.75"/>
+<circle cx="32" cy="16" r="4" fill="#ffd166" fill-opacity="0.75"/>
+<circle cx="46" cy="16" r="4" fill="#06d6a0" fill-opacity="0.75"/>
+<rect x="135" y="9" width="210" height="14" rx="7" fill="rgba(255,255,255,0.06)"/>
+<text x="240" y="19" fill="#9aa1b0" font-family="system-ui,sans-serif" font-size="8" text-anchor="middle">ai-flower-classification.streamlit.app</text>
+<rect x="16" y="46" width="136" height="248" rx="10" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.08)"/>
+<rect x="28" y="60" width="82" height="6" rx="3" fill="#7cc4ff"/>
+<rect x="28" y="82" width="112" height="4" rx="2" fill="rgba(255,255,255,0.12)"/>
+<rect x="28" y="82" width="76" height="4" rx="2" fill="#7cc4ff"/>
+<circle cx="104" cy="84" r="5" fill="#7cc4ff"/>
+<rect x="28" y="114" width="112" height="4" rx="2" fill="rgba(255,255,255,0.12)"/>
+<rect x="28" y="114" width="54" height="4" rx="2" fill="#b69cff"/>
+<circle cx="82" cy="116" r="5" fill="#b69cff"/>
+<rect x="28" y="146" width="112" height="4" rx="2" fill="rgba(255,255,255,0.12)"/>
+<rect x="28" y="146" width="90" height="4" rx="2" fill="#7cc4ff"/>
+<circle cx="118" cy="148" r="5" fill="#7cc4ff"/>
+<rect x="28" y="178" width="112" height="4" rx="2" fill="rgba(255,255,255,0.12)"/>
+<rect x="28" y="178" width="64" height="4" rx="2" fill="#b69cff"/>
+<circle cx="92" cy="180" r="5" fill="#b69cff"/>
+<rect x="28" y="256" width="112" height="22" rx="11" fill="#7cc4ff"/>
+<rect x="164" y="46" width="300" height="72" rx="10" fill="rgba(124,196,255,0.08)" stroke="rgba(124,196,255,0.28)"/>
+<rect x="180" y="62" width="92" height="6" rx="3" fill="#9aa1b0"/>
+<rect x="180" y="78" width="150" height="14" rx="5" fill="#eceef3"/>
+<rect x="374" y="68" width="74" height="28" rx="14" fill="rgba(6,214,160,0.2)" stroke="#06d6a0" stroke-opacity="0.5"/>
+<rect x="164" y="130" width="300" height="164" rx="10" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.08)"/>
+<rect x="180" y="144" width="110" height="6" rx="3" fill="#b69cff"/>
+<rect x="180" y="170" width="64" height="6" rx="3" fill="#9aa1b0"/>
+<rect x="256" y="167" width="190" height="14" rx="7" fill="rgba(255,255,255,0.05)"/>
+<rect x="256" y="167" width="174" height="14" rx="7" fill="#7cc4ff"/>
+<rect x="180" y="206" width="64" height="6" rx="3" fill="#9aa1b0"/>
+<rect x="256" y="203" width="190" height="14" rx="7" fill="rgba(255,255,255,0.05)"/>
+<rect x="256" y="203" width="52" height="14" rx="7" fill="#b69cff"/>
+<rect x="180" y="242" width="64" height="6" rx="3" fill="#9aa1b0"/>
+<rect x="256" y="239" width="190" height="14" rx="7" fill="rgba(255,255,255,0.05)"/>
+<rect x="256" y="239" width="24" height="14" rx="7" fill="#06d6a0"/>
+</svg>
+</div>
+<div>
+<div class="ico">AI · Web App</div>
+<h3>AI Flower Classification System</h3>
+<p>End-to-end machine learning pipeline comparing KNN, Decision Tree, Random Forest, and Logistic Regression with 5-fold cross-validation, deployed as a Streamlit web app with live predictions and Plotly probability charts.</p>
+<div class="proj-tags" aria-label="Technologies used">
+<span class="tag">Python</span>
+<span class="tag">Scikit-Learn</span>
+<span class="tag">Streamlit</span>
+<span class="tag">Plotly</span>
+<span class="tag">Pandas</span>
+<span class="tag">Pytest</span>
+</div>
+<div class="proj-btns">
+<a class="btn p mag" href="https://rockydutta-ai-flower-classification-app-xlvilf.streamlit.app/" target="_blank" rel="noopener">View Live Demo ↗</a>
+<a class="btn mag" href="https://github.com/RockyDutta/AI-Flower-Classification" target="_blank" rel="noopener">GitHub ↗</a>
+</div>
+<details><summary>Contribution &amp; details</summary><ul><li>Built an end-to-end machine learning pipeline to classify Iris species: data loading, cleaning, EDA, scaling, training, evaluation and model saving.</li><li>Compared K-Nearest Neighbors, Decision Tree, Random Forest and Logistic Regression using 5-fold cross-validation, with automatic best-model selection.</li><li>Developed a Streamlit web app with live predictions, confidence scores, Plotly probability charts and a dark/light theme.</li><li>Organized the code into modular components with an automated pytest suite and deployed it on Streamlit Community Cloud.</li></ul></details>
+</div>
+</article>
+<article class="proj proj-feat card glass tilt rev">
+<div class="proj-thumb" aria-hidden="true">
+<svg viewBox="0 0 480 310" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="480" height="310" fill="#0B0E17"/>
+<rect x="0.5" y="0.5" width="479" height="309" stroke="rgba(255,255,255,0.08)"/>
+<rect width="480" height="32" fill="#111626"/>
+<circle cx="18" cy="16" r="4" fill="#ff6b6b" fill-opacity="0.75"/>
+<circle cx="32" cy="16" r="4" fill="#ffd166" fill-opacity="0.75"/>
+<circle cx="46" cy="16" r="4" fill="#06d6a0" fill-opacity="0.75"/>
+<rect x="145" y="9" width="190" height="14" rx="7" fill="rgba(255,255,255,0.06)"/>
+<text x="240" y="19" fill="#9aa1b0" font-family="system-ui,sans-serif" font-size="8" text-anchor="middle">warehouse-inventory · Swagger OpenAPI</text>
+<rect x="16" y="46" width="448" height="38" rx="10" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.08)"/>
+<rect x="28" y="57" width="84" height="16" rx="8" fill="rgba(124,196,255,0.2)"/>
+<rect x="120" y="57" width="84" height="16" rx="8" fill="rgba(182,156,255,0.18)"/>
+<rect x="212" y="57" width="84" height="16" rx="8" fill="rgba(255,255,255,0.06)"/>
+<rect x="374" y="57" width="76" height="16" rx="8" fill="#7cc4ff"/>
+<rect x="16" y="96" width="448" height="44" rx="10" fill="rgba(6,214,160,0.07)" stroke="rgba(6,214,160,0.28)"/>
+<rect x="28" y="110" width="44" height="16" rx="4" fill="#06d6a0"/>
+<rect x="84" y="114" width="146" height="7" rx="3.5" fill="#eceef3"/>
+<rect x="356" y="111" width="94" height="14" rx="7" fill="rgba(255,255,255,0.08)"/>
+<rect x="16" y="150" width="448" height="44" rx="10" fill="rgba(124,196,255,0.07)" stroke="rgba(124,196,255,0.28)"/>
+<rect x="28" y="164" width="44" height="16" rx="4" fill="#7cc4ff"/>
+<rect x="84" y="168" width="170" height="7" rx="3.5" fill="#eceef3"/>
+<rect x="356" y="165" width="94" height="14" rx="7" fill="rgba(255,255,255,0.08)"/>
+<rect x="16" y="204" width="448" height="44" rx="10" fill="rgba(182,156,255,0.07)" stroke="rgba(182,156,255,0.28)"/>
+<rect x="28" y="218" width="44" height="16" rx="4" fill="#b69cff"/>
+<rect x="84" y="222" width="156" height="7" rx="3.5" fill="#eceef3"/>
+<rect x="356" y="219" width="94" height="14" rx="7" fill="rgba(255,255,255,0.08)"/>
+<rect x="16" y="258" width="448" height="36" rx="10" fill="rgba(255,107,107,0.07)" stroke="rgba(255,107,107,0.28)"/>
+<rect x="28" y="268" width="44" height="16" rx="4" fill="#ff6b6b"/>
+<rect x="84" y="272" width="134" height="7" rx="3.5" fill="#eceef3"/>
+<rect x="356" y="269" width="94" height="14" rx="7" fill="rgba(255,255,255,0.08)"/>
+</svg>
+</div>
+<div>
+<div class="ico">Backend · REST API</div>
+<h3>Warehouse Inventory Management System</h3>
+<p>Spring Boot REST API application for managing multi-warehouse inventory across multiple suppliers with CRUD operations, city and category filtering, and Swagger OpenAPI testing.</p>
+<div class="proj-tags" aria-label="Technologies used">
+<span class="tag">Spring Boot</span>
+<span class="tag">Spring Data JPA</span>
+<span class="tag">Hibernate</span>
+<span class="tag">MySQL</span>
+<span class="tag">Maven</span>
+<span class="tag">Swagger OpenAPI</span>
+</div>
+<div class="proj-btns">
+<a class="btn mag" href="https://github.com/RockyDutta/Warehouse_Inventory_Management_System" target="_blank" rel="noopener">GitHub ↗</a>
+</div>
+<details><summary>Contribution &amp; details</summary><ul><li>Developed a Spring Boot REST API application for managing multi-warehouse inventory across multiple suppliers, using Spring Boot, Spring Data JPA, Hibernate, and MySQL.</li><li>Built RESTful APIs for CRUD operations — adding products, updating prices, deleting records, and searching warehouses by type and city.</li><li>Added filtering by category and quantity, with city-wise product views; tested all APIs using Swagger UI.</li></ul></details>
+</div>
+</article>
+<article class="proj proj-feat card glass tilt rev">
+<div class="proj-thumb" aria-hidden="true">
+<svg viewBox="0 0 480 310" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="480" height="310" fill="#0B0E17"/>
+<rect x="0.5" y="0.5" width="479" height="309" stroke="rgba(255,255,255,0.08)"/>
+<rect width="480" height="32" fill="#111626"/>
+<circle cx="18" cy="16" r="4" fill="#ff6b6b" fill-opacity="0.75"/>
+<circle cx="32" cy="16" r="4" fill="#ffd166" fill-opacity="0.75"/>
+<circle cx="46" cy="16" r="4" fill="#06d6a0" fill-opacity="0.75"/>
+<rect x="145" y="9" width="190" height="14" rx="7" fill="rgba(255,255,255,0.06)"/>
+<text x="240" y="19" fill="#9aa1b0" font-family="system-ui,sans-serif" font-size="8" text-anchor="middle">room-rental-manager · React &amp; Node</text>
+<rect x="16" y="46" width="448" height="44" rx="10" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.08)"/>
+<rect x="28" y="60" width="136" height="16" rx="6" fill="rgba(255,255,255,0.05)"/>
+<rect x="176" y="60" width="90" height="16" rx="6" fill="rgba(255,255,255,0.05)"/>
+<rect x="372" y="58" width="78" height="20" rx="10" fill="#7cc4ff"/>
+<rect x="16" y="102" width="448" height="192" rx="10" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.08)"/>
+<rect x="28" y="114" width="424" height="22" rx="6" fill="rgba(255,255,255,0.04)"/>
+<rect x="36" y="148" width="82" height="6" rx="3" fill="#eceef3"/>
+<rect x="150" y="148" width="60" height="6" rx="3" fill="#9aa1b0"/>
+<rect x="252" y="144" width="66" height="14" rx="7" fill="rgba(6,214,160,0.2)"/>
+<rect x="364" y="148" width="42" height="6" rx="3" fill="#7cc4ff"/>
+<rect x="424" y="144" width="22" height="14" rx="4" fill="rgba(255,255,255,0.08)"/>
+<rect x="36" y="182" width="96" height="6" rx="3" fill="#eceef3"/>
+<rect x="150" y="182" width="54" height="6" rx="3" fill="#9aa1b0"/>
+<rect x="252" y="178" width="66" height="14" rx="7" fill="rgba(255,107,107,0.2)"/>
+<rect x="364" y="182" width="42" height="6" rx="3" fill="#b69cff"/>
+<rect x="424" y="178" width="22" height="14" rx="4" fill="rgba(255,255,255,0.08)"/>
+<rect x="36" y="216" width="76" height="6" rx="3" fill="#eceef3"/>
+<rect x="150" y="216" width="68" height="6" rx="3" fill="#9aa1b0"/>
+<rect x="252" y="212" width="66" height="14" rx="7" fill="rgba(6,214,160,0.2)"/>
+<rect x="364" y="216" width="42" height="6" rx="3" fill="#7cc4ff"/>
+<rect x="424" y="212" width="22" height="14" rx="4" fill="rgba(255,255,255,0.08)"/>
+<rect x="36" y="250" width="88" height="6" rx="3" fill="#eceef3"/>
+<rect x="150" y="250" width="58" height="6" rx="3" fill="#9aa1b0"/>
+<rect x="252" y="246" width="66" height="14" rx="7" fill="rgba(6,214,160,0.2)"/>
+<rect x="364" y="250" width="42" height="6" rx="3" fill="#7cc4ff"/>
+<rect x="424" y="246" width="22" height="14" rx="4" fill="rgba(255,255,255,0.08)"/>
+</svg>
+</div>
+<div>
+<div class="ico">Full stack · CRUD</div>
+<h3>Room Rental Manager</h3>
+<p>Web application for managing rental room listings with add, view, and update flows, backed by Node.js/Express REST APIs, MySQL persistence, and dynamic React availability tables.</p>
+<div class="proj-tags" aria-label="Technologies used">
+<span class="tag">React.js</span>
+<span class="tag">Node.js</span>
+<span class="tag">Express.js</span>
+<span class="tag">MySQL</span>
+<span class="tag">REST APIs</span>
+</div>
+<div class="proj-btns">
+<a class="btn mag" href="https://github.com/RockyDutta/room_rental_manager" target="_blank" rel="noopener">GitHub ↗</a>
+</div>
+<details><summary>Contribution &amp; details</summary><ul><li>Built a web application to manage rental room listings with add, view, and update functionality.</li><li>Implemented RESTful APIs and a MySQL database for real-time room data management, with a React UI using dynamic table rendering and conditional styling based on availability.</li></ul></details>
+</div>
+</article>
+<article class="proj proj-feat card glass tilt rev">
+<div class="proj-thumb" aria-hidden="true">
+<svg viewBox="0 0 480 310" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="480" height="310" fill="#0B0E17"/>
+<rect x="0.5" y="0.5" width="479" height="309" stroke="rgba(255,255,255,0.08)"/>
+<rect width="480" height="32" fill="#111626"/>
+<circle cx="18" cy="16" r="4" fill="#ff6b6b" fill-opacity="0.75"/>
+<circle cx="32" cy="16" r="4" fill="#ffd166" fill-opacity="0.75"/>
+<circle cx="46" cy="16" r="4" fill="#06d6a0" fill-opacity="0.75"/>
+<rect x="145" y="9" width="190" height="14" rx="7" fill="rgba(255,255,255,0.06)"/>
+<text x="240" y="19" fill="#9aa1b0" font-family="system-ui,sans-serif" font-size="8" text-anchor="middle">interactive-contact-form · UI</text>
+<rect x="76" y="48" width="328" height="244" rx="14" fill="rgba(255,255,255,0.035)" stroke="rgba(255,255,255,0.1)"/>
+<rect x="100" y="66" width="110" height="8" rx="4" fill="#7cc4ff"/>
+<rect x="100" y="82" width="170" height="5" rx="2.5" fill="#9aa1b0" fill-opacity="0.6"/>
+<rect x="100" y="102" width="134" height="26" rx="7" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.1)"/>
+<rect x="246" y="102" width="134" height="26" rx="7" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.1)"/>
+<rect x="100" y="138" width="280" height="26" rx="7" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.1)"/>
+<rect x="100" y="174" width="280" height="52" rx="7" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.1)"/>
+<rect x="100" y="238" width="112" height="24" rx="12" fill="#7cc4ff"/>
+<rect x="224" y="238" width="156" height="24" rx="12" fill="rgba(6,214,160,0.16)" stroke="#06d6a0" stroke-opacity="0.45"/>
+<circle cx="240" cy="250" r="5" fill="#06d6a0"/>
+<rect x="252" y="247" width="108" height="5" rx="2.5" fill="#eceef3" fill-opacity="0.85"/>
+</svg>
+</div>
+<div>
+<div class="ico">Frontend</div>
+<h3>Interactive Contact Form UI</h3>
+<p>Responsive “Get in Touch” contact form built with semantic HTML5, CSS3, and vanilla JavaScript DOM manipulation to manage form state and display dynamic success feedback without page reloads.</p>
+<div class="proj-tags" aria-label="Technologies used">
+<span class="tag">HTML5</span>
+<span class="tag">CSS3</span>
+<span class="tag">JavaScript (ES6+)</span>
+</div>
+<div class="proj-btns">
+<a class="btn mag" href="https://github.com/RockyDutta/sample_test_repo" target="_blank" rel="noopener">GitHub ↗</a>
+</div>
+<details><summary>Contribution &amp; details</summary><ul><li>Built a responsive “Get in Touch” contact form using custom event listeners and DOM manipulation to manage form state and display dynamic success messages without page reloads.</li></ul></details>
+</div>
+</article>
+<article class="proj proj-feat card glass tilt rev">
+<div class="proj-thumb" aria-hidden="true">
+<svg viewBox="0 0 480 310" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="480" height="310" fill="#0B0E17"/>
+<rect x="0.5" y="0.5" width="479" height="309" stroke="rgba(255,255,255,0.08)"/>
+<rect width="480" height="32" fill="#111626"/>
+<circle cx="18" cy="16" r="4" fill="#ff6b6b" fill-opacity="0.75"/>
+<circle cx="32" cy="16" r="4" fill="#ffd166" fill-opacity="0.75"/>
+<circle cx="46" cy="16" r="4" fill="#06d6a0" fill-opacity="0.75"/>
+<rect x="135" y="9" width="210" height="14" rx="7" fill="rgba(255,255,255,0.06)"/>
+<text x="240" y="19" fill="#9aa1b0" font-family="system-ui,sans-serif" font-size="8" text-anchor="middle">3d-weather-codrops-blond.vercel.app</text>
+<circle cx="344" cy="112" r="48" fill="rgba(124,196,255,0.14)"/>
+<circle cx="344" cy="112" r="28" fill="rgba(182,156,255,0.32)" stroke="#7cc4ff" stroke-width="1.5"/>
+<line x1="286" y1="112" x2="402" y2="112" stroke="rgba(124,196,255,0.35)" stroke-width="1"/>
+<circle cx="96" cy="96" r="2" fill="#7cc4ff" fill-opacity="0.7"/>
+<circle cx="144" cy="78" r="2.5" fill="#b69cff" fill-opacity="0.7"/>
+<circle cx="210" cy="128" r="2" fill="#7cc4ff" fill-opacity="0.6"/>
+<circle cx="262" cy="84" r="2" fill="#eceef3" fill-opacity="0.6"/>
+<circle cx="420" cy="146" r="2.5" fill="#7cc4ff" fill-opacity="0.7"/>
+<rect x="24" y="60" width="148" height="72" rx="12" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.1)"/>
+<rect x="40" y="76" width="66" height="14" rx="5" fill="#eceef3"/>
+<rect x="40" y="98" width="94" height="6" rx="3" fill="#7cc4ff"/>
+<rect x="40" y="110" width="70" height="4" rx="2" fill="#9aa1b0"/>
+<rect x="24" y="206" width="136" height="82" rx="12" fill="rgba(124,196,255,0.08)" stroke="rgba(124,196,255,0.28)"/>
+<circle cx="92" cy="238" r="14" fill="rgba(124,196,255,0.22)" stroke="#7cc4ff"/>
+<rect x="56" y="264" width="72" height="6" rx="3" fill="#eceef3"/>
+<rect x="172" y="206" width="136" height="82" rx="12" fill="rgba(182,156,255,0.08)" stroke="rgba(182,156,255,0.28)"/>
+<circle cx="240" cy="238" r="14" fill="rgba(182,156,255,0.22)" stroke="#b69cff"/>
+<rect x="204" y="264" width="72" height="6" rx="3" fill="#eceef3"/>
+<rect x="320" y="206" width="136" height="82" rx="12" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.12)"/>
+<circle cx="388" cy="238" r="14" fill="rgba(255,255,255,0.12)" stroke="#9aa1b0"/>
+<rect x="352" y="264" width="72" height="6" rx="3" fill="#eceef3"/>
+</svg>
+</div>
+<div>
+<div class="ico">3D · Web</div>
+<h3>Weather 3D Visualization</h3>
+<p>Immersive 3D experience transforming real-time WeatherAPI.com data into interactive atmospheres with rain and snow particle systems, dynamic day/night cycles, lens flares, and forecast portals.</p>
+<div class="proj-tags" aria-label="Technologies used">
+<span class="tag">React</span>
+<span class="tag">React Three Fiber</span>
+<span class="tag">Three.js</span>
+<span class="tag">drei</span>
+<span class="tag">WeatherAPI</span>
+</div>
+<div class="proj-btns">
+<a class="btn p mag" href="https://3d-weather-codrops-blond.vercel.app/" target="_blank" rel="noopener">View Live Demo ↗</a>
+<a class="btn mag" href="https://github.com/RockyDutta/3d-weather-codrops" target="_blank" rel="noopener">GitHub ↗</a>
+</div>
+<details><summary>Contribution &amp; details</summary><ul><li>An immersive 3D experience that turns real-time weather data from WeatherAPI.com into interactive atmospheres.</li><li>Particle systems for rain and snow, a dynamic day/night cycle and cinematic lens flares.</li><li>Forecast portals that let you step into tomorrow’s weather.</li><li>Built with React Three Fiber, Three.js and drei, with a mobile-responsive layout.</li><li>Based on the Codrops tutorial “Creating an Immersive 3D Weather Visualization with React Three Fiber”.</li></ul></details>
+</div>
+</article>
 </div></section>
 
 <section id="skills"><div class="rev"><p class="eyebrow">Skills</p><h2>Toolbox</h2></div>
